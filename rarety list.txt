@@ -1,0 +1,22 @@
+Uncommon: 1/5, Reward: 25
+Rare: 1/10, Reward: 60
+Super Rare: 1/25, Reward: 150
+Epic: 1/50, Reward: 400
+Mythic: 1/150, Reward: 1500
+Legendary: 1/500, Reward: 6000
+Mythical Chroma: 1/1200, Reward: 15000
+Ultra Legendary: 1/5000, Reward: 80000
+Celestial: 1/20000, Reward: 500000
+Divine: 1/100000, Reward: 2500000
+Hypercharge: 1/500000, Reward: 20000000
+Galactic: 1/2000000, Reward: 100000000
+Immortal: 1/10000000, Reward: 1000000000
+Eternal: 1/100000000, Reward: 10000000000
+Glitched: 1/1000000000, Reward: 777777777777
+Infinity: 1/999999999999, Reward: 999999999999999
+Multiversal: 1/5000000000000, Reward: 5000000000000000
+Reality Breaker: 1/100000000000000, Reward: 100000000000000000
+Time Lord: 1/1000000000000000, Reward: 999999999999999999
+Omnipotent: 1/9999999999999999, Reward: 888888888888888888888
+Absolute Zero: 1/1000000000000000000, Reward: 1000000000000000000000
+Beyond Existence: 1/100000000000000000000, Reward: 999999999999999999999999
